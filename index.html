@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriTwin | Precision Agriculture</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>AgriTwin</h1>
+    <p>Digital Twin for Precision Agriculture</p>
+    <span class="badge">Simulation Mode</span>
+</header>
+
+<main>
+
+    <section class="intro">
+        <h2>Smart Irrigation Dashboard</h2>
+        <p>Monitor environmental conditions, estimate water
+        requirements and simulate irrigation control.</p>
+    </section>
+
+    <section class="grid">
+
+        <div class="card">
+            <h3>Temperature</h3>
+            <h2 id="tempValue">30 °C</h2>
+        </div>
+
+        <div class="card">
+            <h3>Humidity</h3>
+            <h2 id="humValue">65%</h2>
+        </div>
+
+        <div class="card">
+            <h3>Soil Moisture</h3>
+            <h2 id="soilValue">35%</h2>
+        </div>
+
+        <div class="card">
+            <h3>Light Condition</h3>
+            <h2 id="lightValue">Bright</h2>
+        </div>
+
+        <div class="card">
+            <h3>Rain Detection</h3>
+            <h2 id="rainValue">No Rain</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pump Status</h3>
+            <h2 id="pumpValue">OFF</h2>
+        </div>
+
+    </section>
+
+    <section class="card wri-card">
+        <h2>Water Requirement Index</h2>
+
+        <div class="gauge" id="gauge">
+            <div class="gauge-inner">
+                <h1 id="wriValue">0%</h1>
+            </div>
+        </div>
+
+        <h3 id="waterStatus">Calculating...</h3>
+        <p>Estimated irrigation requirement</p>
+    </section>
+
+    <section class="card controls">
+
+        <h2>Environmental Simulation</h2>
+
+        <label>Soil Moisture</label>
+        <input type="range" id="soil" min="0" max="100" value="35">
+
+        <label>Temperature</label>
+        <input type="range" id="temp" min="15" max="45" value="30">
+
+        <label>Humidity</label>
+        <input type="range" id="hum" min="0" max="100" value="65">
+
+        <label>Light Condition</label>
+        <select id="light">
+            <option value="100">Bright</option>
+            <option value="0">Dark</option>
+        </select>
+
+        <label>Rain Condition</label>
+        <select id="rain">
+            <option value="100">No Rain</option>
+            <option value="0">Rain Detected</option>
+        </select>
+
+        <button id="pumpButton">Turn Pump ON</button>
+        <button id="resetButton">Reset Simulation</button>
+
+    </section>
+
+    <section class="card about">
+        <h2>About the Project</h2>
+        <p>This project integrates IoT sensors, ESP8266,
+        Blynk cloud and digital twin technology for
+        precision agriculture and smart irrigation.</p>
+
+        <h3>Water Requirement Index Formula</h3>
+        <p>WRI = 0.60S + 0.20T + 0.10L + 0.10R</p>
+
+        <p>S: Soil dryness | T: Temperature factor |
+        L: Light factor | R: Rain factor</p>
+
+        <p>This website uses simulated sensor readings.
+        It does not control physical irrigation hardware.</p>
+
+        <a href="https://github.com/ps9189/digital-twin-precision-agriculture">
+            View GitHub Repository
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <p>Digital Twin for Precision Agriculture</p>
+    <p>Presented by Parkesh S | College Project</p>
+</footer>
+
+</body>
+</html>
